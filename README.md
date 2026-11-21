@@ -156,7 +156,7 @@ env = gym.make("FrozenLake-v1", is_slippery=False)
 
 n_states = env.observation_space.n
 n_actions = env.action_space.n
-
+print("NAME: SAIGURUCHANDRAN G\nREG NO: 212223240143")
 print("Number of states:", n_states)
 print("Number of actions:", n_actions)
 
@@ -337,6 +337,7 @@ print_value_function(
 # -------------------------------------------------
 # Final Q-Tables
 # -------------------------------------------------
+print("NAME: SAIGURUCHANDRAN G\nREG NO: 212223240143")
 
 print("\nFinal Q-table - Fixed Epsilon:")
 print(np.round(Q_fixed, 3))
@@ -364,7 +365,7 @@ success_rate_variable = np.mean(
 print("==============================================")
 print("             FINAL RESULTS")
 print("==============================================")
-
+print("NAME: SAIGURUCHANDRAN G\nREG NO: 212223240143")
 print(f"Fixed Epsilon ({fixed_epsilon}):")
 print(f"  Average reward (last {last_n}): {average_reward_fixed:.4f}")
 print(f"  Success rate (last {last_n}): {success_rate_fixed:.2f}%")
@@ -429,6 +430,7 @@ print(f"Variable Epsilon Success Rate:   {success_rate_variable:.2f}%")
 
 env.close()
 
+
 ```
 
 ---
@@ -436,79 +438,93 @@ env.close()
 ## Output
 
 ```text
-Final Q-table - Fixed Epsilon:
-[[0.01  0.018 0.008 0.023]
- [0.022 0.    0.044 0.043]
- [0.029 0.114 0.05  0.055]
- [0.078 0.    0.002 0.001]
- [0.031 0.03  0.    0.066]
- [0.    0.    0.    0.   ]
- [0.    0.408 0.    0.073]
- [0.    0.    0.    0.   ]
- [0.052 0.    0.123 0.139]
- [0.088 0.276 0.304 0.   ]
- [0.247 0.598 0.    0.161]
- [0.    0.    0.    0.   ]
- [0.    0.    0.    0.   ]
- [0.    0.214 0.61  0.188]
- [0.248 0.656 1.    0.124]
- [0.    0.    0.    0.   ]]
-
-Final Q-table - Variable Epsilon:
-[[0.737 0.916 0.654 0.603]
- [0.685 0.    0.608 0.604]
- [0.701 0.659 0.584 0.703]
- [0.59  0.    0.222 0.298]
- [0.727 0.926 0.    0.731]
- [0.    0.    0.    0.   ]
- [0.    0.821 0.    0.712]
- [0.    0.    0.    0.   ]
- [0.757 0.    0.97  0.818]
- [0.883 0.886 0.98  0.   ]
- [0.893 0.99  0.    0.9  ]
- [0.    0.    0.    0.   ]
- [0.    0.    0.    0.   ]
- [0.    0.923 0.99  0.954]
- [0.937 0.99  1.    0.979]
- [0.    0.    0.    0.   ]]
-
-
+NAME: SAIGURUCHANDRAN G
+REG NO: 212223240143
+Number of states: 16
+Number of actions: 4
+Running Fixed Epsilon Monte Carlo Control...
+Fixed epsilon experiment completed.
+Final epsilon: 0.9
+Running Variable Epsilon Monte Carlo Control...
+Variable epsilon experiment completed.
+Minimum epsilon: 0.05
 
 Learned Policy - Fixed Epsilon
-[['U' 'R' 'D' 'L']
- ['U' 'L' 'D' 'L']
- ['U' 'R' 'D' 'L']
+[['U' 'U' 'D' 'U']
+ ['D' 'L' 'D' 'L']
+ ['R' 'D' 'D' 'L']
  ['L' 'R' 'R' 'L']]
 
 Estimated State-Value Function - Fixed Epsilon
-[[0.023 0.044 0.114 0.078]
- [0.066 0.    0.408 0.   ]
- [0.139 0.304 0.598 0.   ]
- [0.    0.61  1.    0.   ]]
+[[0.012 0.004 0.006 0.022]
+ [0.029 0.    0.083 0.   ]
+ [0.089 0.231 0.552 0.   ]
+ [0.    0.607 1.    0.   ]]
 
 Learned Policy - Variable Epsilon
-[['D' 'L' 'U' 'L']
+[['D' 'U' 'L' 'L']
  ['D' 'L' 'D' 'L']
  ['R' 'R' 'D' 'L']
  ['L' 'R' 'R' 'L']]
 
 Estimated State-Value Function - Variable Epsilon
-[[0.916 0.685 0.703 0.59 ]
- [0.926 0.    0.821 0.   ]
- [0.97  0.98  0.99  0.   ]
- [0.    0.99  1.    0.   ]]
+[[0.9   0.705 0.799 0.745]
+ [0.923 0.    0.898 0.   ]
+ [0.932 0.979 0.989 0.   ]
+ [0.    0.985 1.    0.   ]]
+NAME: SAIGURUCHANDRAN G
+REG NO: 212223240143
 
+Final Q-table - Fixed Epsilon:
+[[0.    0.006 0.    0.012]
+ [0.003 0.    0.001 0.004]
+ [0.    0.006 0.002 0.002]
+ [0.01  0.    0.    0.022]
+ [0.    0.029 0.    0.   ]
+ [0.    0.    0.    0.   ]
+ [0.    0.083 0.    0.014]
+ [0.    0.    0.    0.   ]
+ [0.057 0.    0.089 0.   ]
+ [0.136 0.231 0.225 0.   ]
+ [0.214 0.552 0.    0.046]
+ [0.    0.    0.    0.   ]
+ [0.    0.    0.    0.   ]
+ [0.    0.468 0.607 0.17 ]
+ [0.17  0.459 1.    0.158]
+ [0.    0.    0.    0.   ]]
 
-
-Average reward over last 1000 episodes: 
+Final Q-table - Variable Epsilon:
+[[0.684 0.9   0.633 0.717]
+ [0.66  0.    0.701 0.705]
+ [0.799 0.793 0.7   0.735]
+ [0.745 0.    0.279 0.367]
+ [0.554 0.923 0.    0.588]
+ [0.    0.    0.    0.   ]
+ [0.    0.898 0.    0.798]
+ [0.    0.    0.    0.   ]
+ [0.66  0.    0.932 0.652]
+ [0.775 0.741 0.979 0.   ]
+ [0.964 0.989 0.    0.913]
+ [0.    0.    0.    0.   ]
+ [0.    0.    0.    0.   ]
+ [0.    0.79  0.985 0.888]
+ [0.979 0.989 1.    0.974]
+ [0.    0.    0.    0.   ]]
+==============================================
+             FINAL RESULTS
+==============================================
+NAME: SAIGURUCHANDRAN G
+REG NO: 212223240143
 Fixed Epsilon (0.9):
-  Average reward (last 1000): 0.0330
-  Success rate (last 1000): 3.30%
+  Average reward (last 1000): 0.0400
+  Success rate (last 1000): 4.00%
 
 Variable Epsilon:
   Epsilon range: 1.0 -> 0.05
-  Average reward (last 1000): 0.9380
-  Success rate (last 1000): 93.80%
+  Average reward (last 1000): 0.9340
+  Success rate (last 1000): 93.40%
+<img width="863" height="537" alt="image" src="https://github.com/user-attachments/assets/8a9309e8-db23-4523-aee8-a79840dd375b" />
+
 ```
 
 
