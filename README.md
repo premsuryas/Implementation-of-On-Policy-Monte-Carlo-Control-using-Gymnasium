@@ -1,11 +1,11 @@
 # Implementation-of-On-Policy-Monte-Carlo-Control-using-Gymnasium
----
+
 
 ## Aim
 
 To implement **Monte Carlo Control** using the Gymnasium `FrozenLake-v1` environment and learn an improved policy by estimating the action-value function from complete episodes.
 
----
+
 
 ## Problem Statement
 
@@ -19,7 +19,7 @@ The objective of this experiment is to:
 4. Improve the policy based on the learned Q-values.
 5. Display the final Q-table, estimated state-value function, learned policy, and learning curve.
 
----
+=
 
 ## Software Requirements
 
@@ -156,7 +156,7 @@ env = gym.make("FrozenLake-v1", is_slippery=False)
 
 n_states = env.observation_space.n
 n_actions = env.action_space.n
-print("NAME: SAIGURUCHANDRAN G\nREG NO: 212223240143")
+print("NAME: PREMKUMAR S\nREG NO: 212223240125")
 print("Number of states:", n_states)
 print("Number of actions:", n_actions)
 
@@ -337,7 +337,7 @@ print_value_function(
 # -------------------------------------------------
 # Final Q-Tables
 # -------------------------------------------------
-print("NAME: SAIGURUCHANDRAN G\nREG NO: 212223240143")
+print("NAME: PREM KUMAR S \nREG NO: 212223240125")
 
 print("\nFinal Q-table - Fixed Epsilon:")
 print(np.round(Q_fixed, 3))
@@ -365,7 +365,7 @@ success_rate_variable = np.mean(
 print("==============================================")
 print("             FINAL RESULTS")
 print("==============================================")
-print("NAME: SAIGURUCHANDRAN G\nREG NO: 212223240143")
+print("NAME: PREM KUMAR S\nREG NO: 212223240125")
 print(f"Fixed Epsilon ({fixed_epsilon}):")
 print(f"  Average reward (last {last_n}): {average_reward_fixed:.4f}")
 print(f"  Success rate (last {last_n}): {success_rate_fixed:.2f}%")
@@ -432,14 +432,10 @@ env.close()
 
 
 ```
-
----
-
-## Output
-
-```text
-NAME: SAIGURUCHANDRAN G
-REG NO: 212223240143
+## Output:
+```
+NAME: PREM KUMAR S
+REG NO: 212223240125
 Number of states: 16
 Number of actions: 4
 Running Fixed Epsilon Monte Carlo Control...
@@ -450,89 +446,84 @@ Variable epsilon experiment completed.
 Minimum epsilon: 0.05
 
 Learned Policy - Fixed Epsilon
-[['U' 'U' 'D' 'U']
- ['D' 'L' 'D' 'L']
+[['R' 'R' 'D' 'L']
+ ['L' 'L' 'D' 'L']
  ['R' 'D' 'D' 'L']
  ['L' 'R' 'R' 'L']]
 
 Estimated State-Value Function - Fixed Epsilon
-[[0.012 0.004 0.006 0.022]
- [0.029 0.    0.083 0.   ]
- [0.089 0.231 0.552 0.   ]
- [0.    0.607 1.    0.   ]]
+[[0.182 0.208 0.239 0.153]
+ [0.15  0.    0.329 0.   ]
+ [0.164 0.286 0.735 0.   ]
+ [0.    0.572 1.    0.   ]]
 
 Learned Policy - Variable Epsilon
-[['D' 'U' 'L' 'L']
+[['R' 'R' 'D' 'L']
  ['D' 'L' 'D' 'L']
- ['R' 'R' 'D' 'L']
+ ['R' 'D' 'D' 'L']
  ['L' 'R' 'R' 'L']]
 
 Estimated State-Value Function - Variable Epsilon
-[[0.9   0.705 0.799 0.745]
- [0.923 0.    0.898 0.   ]
- [0.932 0.979 0.989 0.   ]
- [0.    0.985 1.    0.   ]]
-NAME: SAIGURUCHANDRAN G
-REG NO: 212223240143
+[[0.927 0.937 0.947 0.857]
+ [0.818 0.    0.978 0.   ]
+ [0.871 0.963 0.989 0.   ]
+ [0.    0.989 1.    0.   ]]
+NAME: PREMKUMAR S
+REG NO: 212223240125
 
 Final Q-table - Fixed Epsilon:
-[[0.    0.006 0.    0.012]
- [0.003 0.    0.001 0.004]
- [0.    0.006 0.002 0.002]
- [0.01  0.    0.    0.022]
- [0.    0.029 0.    0.   ]
+[[0.084 0.077 0.182 0.066]
+ [0.122 0.    0.208 0.106]
+ [0.092 0.239 0.138 0.218]
+ [0.153 0.    0.    0.001]
+ [0.15  0.11  0.    0.093]
  [0.    0.    0.    0.   ]
- [0.    0.083 0.    0.014]
+ [0.    0.329 0.    0.154]
  [0.    0.    0.    0.   ]
- [0.057 0.    0.089 0.   ]
- [0.136 0.231 0.225 0.   ]
- [0.214 0.552 0.    0.046]
+ [0.042 0.    0.164 0.007]
+ [0.023 0.286 0.249 0.   ]
+ [0.178 0.735 0.    0.056]
  [0.    0.    0.    0.   ]
  [0.    0.    0.    0.   ]
- [0.    0.468 0.607 0.17 ]
- [0.17  0.459 1.    0.158]
+ [0.    0.194 0.572 0.195]
+ [0.353 0.69  1.    0.238]
  [0.    0.    0.    0.   ]]
 
 Final Q-table - Variable Epsilon:
-[[0.684 0.9   0.633 0.717]
- [0.66  0.    0.701 0.705]
- [0.799 0.793 0.7   0.735]
- [0.745 0.    0.279 0.367]
- [0.554 0.923 0.    0.588]
+[[0.676 0.759 0.927 0.694]
+ [0.728 0.    0.937 0.724]
+ [0.791 0.947 0.807 0.693]
+ [0.857 0.    0.193 0.271]
+ [0.484 0.818 0.    0.485]
  [0.    0.    0.    0.   ]
- [0.    0.898 0.    0.798]
+ [0.    0.978 0.    0.833]
  [0.    0.    0.    0.   ]
- [0.66  0.    0.932 0.652]
- [0.775 0.741 0.979 0.   ]
- [0.964 0.989 0.    0.913]
+ [0.573 0.    0.871 0.624]
+ [0.728 0.963 0.81  0.   ]
+ [0.925 0.989 0.    0.923]
  [0.    0.    0.    0.   ]
  [0.    0.    0.    0.   ]
- [0.    0.79  0.985 0.888]
- [0.979 0.989 1.    0.974]
+ [0.    0.89  0.989 0.774]
+ [0.966 0.99  1.    0.936]
  [0.    0.    0.    0.   ]]
 ==============================================
              FINAL RESULTS
 ==============================================
-NAME: SAIGURUCHANDRAN G
-REG NO: 212223240143
+NAME: PREMKUMAR S
+REG NO: 212223240125
 Fixed Epsilon (0.9):
   Average reward (last 1000): 0.0400
   Success rate (last 1000): 4.00%
 
 Variable Epsilon:
   Epsilon range: 1.0 -> 0.05
-  Average reward (last 1000): 0.9340
-  Success rate (last 1000): 93.40%
-<img width="863" height="537" alt="image" src="https://github.com/user-attachments/assets/8a9309e8-db23-4523-aee8-a79840dd375b" />
-
+  Average reward (last 1000): 0.9310
+  Success rate (last 1000): 93.10%
 ```
+<img width="1083" height="656" alt="image" src="https://github.com/user-attachments/assets/3d33cdca-25fc-4f45-9b86-da1f23c32c98" />
 
-
----
-
-## Result
-```text
-
+## Result:
+```
 The Monte Carlo Control algorithm was implemented on the FrozenLake-v1 environment using both Fixed Epsilon and Variable/Decaying Epsilon strategies.
 
 For Fixed Epsilon (ε = 0.9):
@@ -544,13 +535,9 @@ For Variable Epsilon (ε = 1.0 → 0.05):
 - Success rate over the last 1000 episodes: 93.80%
 
 The learning curve shows that the Variable Epsilon strategy gradually improves during training and reaches an average reward of approximately 0.9 or higher, while the Fixed Epsilon strategy remains at a much lower reward level. The final Q-table and state-value function also show that the Variable Epsilon strategy learns significantly better state-action values.
-
 ```
----
-
-## Inference
-```text
-
+## Inference:
+```
 The results demonstrate that Variable/Decaying Epsilon performs significantly better than Fixed Epsilon for Monte Carlo Control in the FrozenLake environment.
 
 The Fixed Epsilon strategy maintains a high exploration level throughout training, which prevents the agent from sufficiently exploiting the learned optimal actions. This results in a low success rate of only 3.30%.
@@ -558,13 +545,14 @@ The Fixed Epsilon strategy maintains a high exploration level throughout trainin
 In contrast, the Variable Epsilon strategy starts with high exploration and gradually reduces epsilon from 1.0 to 0.05. This allows the agent to explore different actions during the early stages and increasingly exploit the learned policy during later stages.
 
 Therefore, the Variable/Decaying Epsilon strategy provides a better balance between exploration and exploitation and achieves a much higher success rate of 93.80%. Hence, for this experiment, Variable Epsilon is more effective than Fixed Epsilon for learning an optimal policy using Monte Carlo Control.
-
-
 ```
 
 
 
 
 
----
+
+
+
+
 
